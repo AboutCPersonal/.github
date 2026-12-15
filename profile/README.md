@@ -8,9 +8,9 @@
 
 [quickjs](https://github.com/AboutCPersonal/quickjs) · [sljit](https://github.com/AboutCPersonal/sljit) · [pbc](https://github.com/AboutCPersonal/pbc) · [uSockets](https://github.com/AboutCPersonal/uSockets) · [znet](https://github.com/AboutCPersonal/znet)
 
-## 图形与渲染
+## 图形与界面布局
 
-[sokol](https://github.com/AboutCPersonal/sokol) · [FidelityFX-FSR](https://github.com/AboutCPersonal/FidelityFX-FSR) · [light2d](https://github.com/AboutCPersonal/light2d)
+[sokol](https://github.com/AboutCPersonal/sokol) · [FidelityFX-FSR](https://github.com/AboutCPersonal/FidelityFX-FSR) · [light2d](https://github.com/AboutCPersonal/light2d) · [AboutCPP/clay](https://github.com/AboutCPP/clay)
 
 ## 相关方向
 
