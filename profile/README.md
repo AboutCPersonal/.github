@@ -1,0 +1,17 @@
+# C 语言与底层组件
+
+轻量运行时、网络通信和图形组件。
+
+[查看全部公开仓库](https://github.com/orgs/AboutCPersonal/repositories) · 以下为精选项目，跨组织项目标明来源。
+
+## 脚本与网络
+
+[quickjs](https://github.com/AboutCPersonal/quickjs) · [sljit](https://github.com/AboutCPersonal/sljit) · [pbc](https://github.com/AboutCPersonal/pbc) · [uSockets](https://github.com/AboutCPersonal/uSockets) · [znet](https://github.com/AboutCPersonal/znet)
+
+## 图形与渲染
+
+[sokol](https://github.com/AboutCPersonal/sokol) · [FidelityFX-FSR](https://github.com/AboutCPersonal/FidelityFX-FSR) · [light2d](https://github.com/AboutCPersonal/light2d)
+
+## 相关方向
+
+[C++ 组件与实践](https://github.com/AboutCPP) · [游戏服务端与网络](https://github.com/AboutServer)
