@@ -10,6 +10,8 @@
 
 ## 图形与界面布局
 
+[amoeba（C 语言约束求解）](https://github.com/AboutCPersonal/amoeba)
+
 [sokol](https://github.com/AboutCPersonal/sokol) · [FidelityFX-FSR](https://github.com/AboutCPersonal/FidelityFX-FSR) · [light2d](https://github.com/AboutCPersonal/light2d) · [AboutCPP/clay](https://github.com/AboutCPP/clay)
 
 ## 相关方向
