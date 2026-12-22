@@ -6,9 +6,9 @@
 
 ## 脚本与网络
 
-[kcp](https://github.com/AboutCPersonal/kcp) 用 C 实现可靠传输协议，底层数据收发由接入方提供。
+[AboutNetworking/kcp](https://github.com/AboutNetworking/kcp) 用 C 实现可靠传输协议，底层数据收发由接入方提供。
 
-[quickjs](https://github.com/AboutCPersonal/quickjs) · [sljit](https://github.com/AboutCPersonal/sljit) · [pbc](https://github.com/AboutCPersonal/pbc) · [uSockets](https://github.com/AboutCPersonal/uSockets) · [znet](https://github.com/AboutCPersonal/znet)
+[quickjs](https://github.com/AboutCPersonal/quickjs) · [sljit](https://github.com/AboutCPersonal/sljit) · [pbc](https://github.com/AboutCPersonal/pbc) · [AboutNetworking/uSockets](https://github.com/AboutNetworking/uSockets) · [AboutNetworking/znet](https://github.com/AboutNetworking/znet)
 
 ## 图形与界面布局
 
@@ -19,3 +19,7 @@
 ## 相关方向
 
 [C++ 组件与实践](https://github.com/AboutCPP) · [游戏服务端与网络](https://github.com/AboutServer)
+
+## 网络通信专题
+
+[通用网络协议与通信框架](https://github.com/AboutNetworking)
