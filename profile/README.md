@@ -18,7 +18,7 @@
 
 ## 相关方向
 
-[C++ 组件与实践](https://github.com/AboutCPP) · [游戏服务端与网络](https://github.com/AboutServer)
+[C++ 组件与实践](https://github.com/AboutCPP) · [服务端框架与后端组件](https://github.com/AboutServer)
 
 ## 网络通信专题
 
