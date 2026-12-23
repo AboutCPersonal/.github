@@ -16,6 +16,10 @@
 
 [sokol](https://github.com/AboutCPersonal/sokol) · [FidelityFX-FSR](https://github.com/AboutCPersonal/FidelityFX-FSR) · [light2d](https://github.com/AboutCPersonal/light2d) · [AboutCPP/clay](https://github.com/AboutCPP/clay)
 
+## 嵌入式图形
+
+- [rt-u8g2](https://github.com/AboutCPersonal/rt-u8g2) · 嵌入式图形库
+
 ## 相关方向
 
 [C++ 组件与实践](https://github.com/AboutCPP) · [服务端框架与后端组件](https://github.com/AboutServer)
