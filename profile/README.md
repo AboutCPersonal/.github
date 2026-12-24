@@ -2,23 +2,23 @@
 
 轻量运行时、网络通信和图形组件。
 
-[查看全部公开仓库](https://github.com/orgs/AboutCPersonal/repositories) · 以下为精选项目，跨组织项目标明来源。
+[查看全部公开仓库](https://github.com/orgs/AboutCLang/repositories) · 以下为精选项目，跨组织项目标明来源。
 
 ## 脚本与网络
 
 [AboutNetworking/kcp](https://github.com/AboutNetworking/kcp) 用 C 实现可靠传输协议，底层数据收发由接入方提供。
 
-[quickjs](https://github.com/AboutCPersonal/quickjs) · [sljit](https://github.com/AboutCPersonal/sljit) · [pbc](https://github.com/AboutCPersonal/pbc) · [AboutNetworking/uSockets](https://github.com/AboutNetworking/uSockets) · [AboutNetworking/znet](https://github.com/AboutNetworking/znet)
+[quickjs](https://github.com/AboutCLang/quickjs) · [sljit](https://github.com/AboutCLang/sljit) · [pbc](https://github.com/AboutCLang/pbc) · [AboutNetworking/uSockets](https://github.com/AboutNetworking/uSockets) · [AboutNetworking/znet](https://github.com/AboutNetworking/znet)
 
 ## 图形与界面布局
 
-[amoeba（C 语言约束求解）](https://github.com/AboutCPersonal/amoeba)
+[amoeba（C 语言约束求解）](https://github.com/AboutCLang/amoeba)
 
-[sokol](https://github.com/AboutCPersonal/sokol) · [FidelityFX-FSR](https://github.com/AboutCPersonal/FidelityFX-FSR) · [light2d](https://github.com/AboutCPersonal/light2d) · [AboutCPP/clay](https://github.com/AboutCPP/clay)
+[sokol](https://github.com/AboutCLang/sokol) · [FidelityFX-FSR](https://github.com/AboutCLang/FidelityFX-FSR) · [light2d](https://github.com/AboutCLang/light2d) · [AboutCPP/clay](https://github.com/AboutCPP/clay)
 
 ## 嵌入式图形
 
-- [rt-u8g2](https://github.com/AboutCPersonal/rt-u8g2) · 嵌入式图形库
+- [rt-u8g2](https://github.com/AboutCLang/rt-u8g2) · 嵌入式图形库
 
 ## 相关方向
 
